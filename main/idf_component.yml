@@ -1,0 +1,5 @@
+## ESP Component Registry dependencies (downloaded on first build)
+dependencies:
+  idf: ">=5.2.0"
+  espressif/esp_rainmaker: ">=1.5.0"
+  espressif/esp_insights: ">=1.2.0"

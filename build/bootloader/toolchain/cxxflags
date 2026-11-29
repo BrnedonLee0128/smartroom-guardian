@@ -1,0 +1,4 @@
+"-specs=C:/Users/User/Embedded/Project/smartroom_guardian/firmware/build/bootloader/specs/picolibc.specs"
+-march=rv32imc_zicsr_zifencei
+-mtune=esp-base
+-fno-rtti
